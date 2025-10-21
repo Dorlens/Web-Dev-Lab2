@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+dump.redb
+*.pyc
+dev
+.env
